@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:ital,wght@0,400;0,500;1,400&family=ZCOOL+QingKe+HuangYou&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-display: "Inter", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-archive-paper: #F5F2ED;
+  --color-archive-ink: #1A1A1A;
+  --color-archive-accent: #4A5D4E;
+  --color-archive-line: rgba(26, 26, 26, 0.1);
+}
+
+body {
+  background-color: var(--color-archive-paper);
+  color: var(--color-archive-ink);
+  overflow-x: hidden;
+}
+
+.archive-grid {
+  background-image: radial-gradient(var(--color-archive-line) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.stamp-effect {
+  mix-blend-mode: multiply;
+  opacity: 0.8;
+}
+
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
